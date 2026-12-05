@@ -9,6 +9,15 @@ nav_order: 9
 
 ## Conventions
 
+## Trig
+
+$$
+\begin{aligned}
+\sin (x\pm y) &= \sin x \cos y \pm \sin y\cos x\\
+\cos (x\pm y) &= \cos^2 x \mp \sin^2 y
+\end{aligned}
+$$
+
 ## Expansions
 
 $$
