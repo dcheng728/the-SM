@@ -57,11 +57,27 @@ $$
 
 ### Friedmann equations
 
-$$\left(\frac{\dot a}{a}\right)^2=\frac{8\pi G}{3}\rho-\frac{K}{a^2}$$
+$$
+\begin{aligned}
+\left(\frac{\dot a}{a}\right)^2
+&=\frac{8\pi G}{3}\rho-\frac{k}{a^2}\\
+\frac{\ddot a}{a}
+&=-\frac{4\pi G}{3}(\rho+3P)\\
+\dot\rho+3\frac{\dot a}{a}(\rho+P)
+&=0,\qquad \rho=\sum_i\rho_i
+\end{aligned}
+$$
 
-$$\frac{\ddot a}{a}=-\frac{4\pi G}{3}(\rho+3P)$$
+Writing $\Omega_i = \tfrac{\rho_o}{\rho_{\rm crit}}$, $\rho_{\rm crit} = \tfrac{3H^2}{8\pi G}$,
 
-$$\dot\rho+3\frac{\dot a}{a}(\rho+P)=0,\qquad \rho=\sum_i\rho_i$$
+$$
+\begin{aligned}
+H^2 
+&= H_0^2 [\Omega_r a^{-4} + \Omega_m a^{-3} + \Omega_\lambda],\quad \Omega_{m} = \Omega_{b} + \Omega_{c}\\
+\frac{\ddot{a}}{a}
+&=-\frac{H_0^2}{2}[2\Omega_r a^{-4} + \Omega_m a^{-3} - 2 \Omega_\Lambda].
+\end{aligned}
+$$
 
 ### Dilution Laws
 
@@ -72,9 +88,9 @@ $$
 
 | Component | $w$ | Density | Why
 |---|---|---|---|
-| baryon | 0 | $a^{-3}$ | Particle number is conserved while volume expands |
+| baryon and CDM | 0 | $a^{-3}$ | Particle number is conserved while volume expands |
 | radiation | $1/3$ | $a^{-4}$ | Number dilutes as $a^{-3}$ but also redshift $a^{-1}$ for energy |
-| cosmological constant | $-1$ | constant | ? |
+| cosmological constant | $-1$ | constant $\rho_\Lambda = \frac{\Lambda}{8\pi G}$ | ? |
 
 <figure>
 <img src="{{ '/source/images/cmb.webp' | relative_url }}" alt="All-sky map of the cosmic microwave background temperature from Planck: small blue and red blotches on a nearly uniform background">
