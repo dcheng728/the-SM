@@ -164,7 +164,7 @@ $$
 \Phi(x) = \exp (i \xi^i(x) k^i) \Phi_{\rm uni}
 $$
 
-### Higgs, W, Z mass
+### Higgs, W, Z, A 
 
 $$
 \begin{aligned}
@@ -197,64 +197,36 @@ Z_\mu &= -B_\mu\sin\theta_W + W^3_\mu\cos\theta_W
 \end{aligned}
 $$
 
+<figure style="width: 330px; max-width: 100%">
+<img src="{{ '/source/images/weinberg-angle.svg' | relative_url }}" alt="Left: the photon and Z axes are the B and W3 axes rotated by the Weinberg angle. Right: right triangle with legs g2 and g1, the Weinberg angle next to g2, and e as the height onto the hypotenuse">
+</figure>
+
 $$
 \begin{aligned}
   m_H^2 &= 2\lambda v ^2 = 2 \mu^2 \\
-  m_\pm^2 &= m_1^2 = m_2^2 = g_2^2 v^2 /4 \\
+  m_W^2 &= g_2^2 v^2 /4 \\
   m_Z^2 &= (g_1^2 + g_2^2) v^2 /4 \\
+  e &= g_2\sin\theta_W = g_1\cos\theta_W\\
 \end{aligned}
 $$
+
+
+|  | Current value <sup>[[1]](#ref-1)</sup> |
+|---|---|
+| $$m_H$$ | 125.13 ± 0.11 $$\mathrm{GeV}$$ |
+| $$m_W$$ | 80.3625 ± 0.0077 $$\mathrm{GeV}$$ |
+| $$m_Z$$ | 91.1879 ± 0.0020 $$\mathrm{GeV}$$ |
+| $$\theta_W\vert_{m_Z}$$ | 28.741° ± 0.004° |
+| $$e\vert_{m_W}$$ | ≈ 0.313 |
+
 
 
 ## Fermion currents
 
 
-## Measured values
+<details markdown="1">
+<summary>References</summary>
 
-### Quarks (mass)
+1. {:#ref-1} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Physical constants](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf), [Electroweak model](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf).
 
-|  | $$Q$$ | $$T_3$$ (L) | value |
-|---|---|---|---|
-| $$u$$ | $$+2/3$$ | $$+1/2$$ | 2.16 ± 0.07 $$\mathrm{MeV}$$ |
-| $$d$$ | $$-1/3$$ | $$-1/2$$ | 4.70 ± 0.07 $$\mathrm{MeV}$$ |
-| $$s$$ | $$-1/3$$ | $$-1/2$$ | 93.5 ± 0.8 $$\mathrm{MeV}$$ |
-| $$c$$ | $$+2/3$$ | $$+1/2$$ | 1.2730 ± 0.0046 $$\mathrm{GeV}$$ |
-| $$b$$ | $$-1/3$$ | $$-1/2$$ | 4.183 ± 0.007 $$\mathrm{GeV}$$ |
-| $$t$$ | $$+2/3$$ | $$+1/2$$ | 172.56 ± 0.31 $$\mathrm{GeV}$$ |
-
-Source: [PDG 2025](https://pdg.lbl.gov). $$\overline{\mathrm{MS}}$$ masses: $$m_{u,d,s}$$ at 2 GeV, $$m_c(m_c)$$, $$m_b(m_b)$$; $$m_t$$ from direct measurement.
-
-### Leptons (mass)
-
-|  | $$Q$$ | $$T_3$$ (L) | value |
-|---|---|---|---|
-| $$e$$ | $$-1$$ | $$-1/2$$ | 0.51099895 $$\mathrm{MeV}$$ |
-| $$\mu$$ | $$-1$$ | $$-1/2$$ | 105.6583755 ± 0.0000023 $$\mathrm{MeV}$$ |
-| $$\tau$$ | $$-1$$ | $$-1/2$$ | 1776.93 ± 0.09 $$\mathrm{MeV}$$ |
-| $$m_\beta$$ | $$0$$ | $$+1/2$$ | < 0.8 $$\mathrm{eV}$$ |
-
-Source: [PDG 2025](https://pdg.lbl.gov); $$m_\beta$$ from [PDG 2024](https://pdg.lbl.gov), 90% CL upper limit on the effective mass $$\sqrt{\sum_i |U_{ei}|^2 m_i^2}$$ (flavour states have no definite mass).
-
-### Bosons (mass)
-
-|  | spin | value |
-|---|---|---|
-| $$\gamma$$ | 1 | 0 |
-| $$g$$ | 1 | 0 |
-| $$W^\pm$$ | 1 | 80.3692 ± 0.0133 $$\mathrm{GeV}$$ |
-| $$Z$$ | 1 | 91.1880 ± 0.0020 $$\mathrm{GeV}$$ |
-| $$H$$ | 0 | 125.20 ± 0.11 $$\mathrm{GeV}$$ |
-
-Source: [PDG 2025](https://pdg.lbl.gov).
-
-### Constants
-
-|  | value |
-|---|---|
-| $$\alpha^{-1}(0)$$ | 137.035999177 ± 0.000000021 |
-| $$\alpha_s(M_Z)$$ | 0.1180 ± 0.0009 |
-| $$\sin^2\theta_W$$ | 0.23129 ± 0.00004 |
-| $$G_F$$ | 1.1663788 ± 0.0000006 $$\mathrm{\times10^{-5}\ GeV^{-2}}$$ |
-| $$v$$ | 246.22 $$\mathrm{GeV}$$ |
-
-Sources: $$\alpha^{-1}$$ from [CODATA 2022](https://physics.nist.gov/cuu/Constants/); the rest from [PDG 2024](https://pdg.lbl.gov). $$\sin^2\theta_W$$ is $$\overline{\mathrm{MS}}$$ at $$M_Z$$; $$v$$ is derived from $$G_F$$.
+</details>
