@@ -10,7 +10,7 @@ nav_order: 0
 Conventions: 
 - metric diag$(+{-}{-}{-})$
 - $g_3, g_2, g_1$ are the $SU(3), SU(2), U(1)_Y$ couplings
-- Symmetries: $M(\theta)\Phi = e^{-i\theta_i X_i}\Phi$, $[X_i,X_j]=if_{ijk} X_k$.
+- Symmetries: $M(\theta)\Phi = e^{i\theta_i X_i}\Phi$, $[X_i,X_j]=if_{ijk} X_k$.
 
 ## Fields
 
@@ -41,7 +41,7 @@ e^X e^Y = e^{X+Y+\tfrac12[X,Y]} + ...
 $$
 
 $$
-f_{ijk} + f_{jki} + f_{kij} = 0.
+f_{ijl}f_{klm} + f_{jkl}f_{ilm} + f_{kil}f_{jlm} = 0
 $$
 
 ### SU(2) (Pauli Matrices)
@@ -51,7 +51,7 @@ $$
 
 $$
 \sigma_i^\dagger = \sigma_i,\quad
-[\sigma_i,\sigma_j] = 2\epsilon_{ijk} \sigma_k.
+[\sigma_i,\sigma_j] = 2i\epsilon_{ijk} \sigma_k.
 $$
 
 $$
@@ -67,32 +67,78 @@ $$
 
 ## Lagrangian
 
+
+
 $$\mathcal L_{SM}=\mathcal L_{\rm gauge}+\mathcal L_{\rm spinor}+\mathcal L_{\rm Higgs}+\mathcal L_{\rm Yukawa}+\mathcal L_\Theta$$
 
 $$\begin{aligned}
 G^{(a)}_{\mu\nu}
-&=\partial_\mu G^{(a)}_\nu-\partial_\nu G^{(a)}_\mu+g_3 f^{abc}G^{(b)}_\mu G^{(c)}_\nu\\
+&=\partial_\mu G^{(a)}_\nu-\partial_\nu G^{(a)}_\mu-g_3 f^{abc}G^{(b)}_\mu G^{(c)}_\nu\\
 W^{(i)}_{\mu\nu}
-&=\partial_\mu W^{(i)}_\nu-\partial_\nu W^{(i)}_\mu+g_2\epsilon^{ijk}W^{(j)}_\mu W^{(k)}_\nu\\
+&=\partial_\mu W^{(i)}_\nu-\partial_\nu W^{(i)}_\mu-g_2\epsilon^{ijk}W^{(j)}_\mu W^{(k)}_\nu\\
 B_{\mu\nu}&=\partial_\mu B_\nu-\partial_\nu B_\mu
 \end{aligned}$$
 
-**Covariant derivative.** $$D_\mu=\partial_\mu-ig_3 G^a_\mu\tfrac{\lambda^a}{2}-ig_2 W^i_\mu\tfrac{\sigma^i}{2}-ig_1 Y B_\mu$$
+
+$$D_\mu=\partial_\mu+ig_3 G^a_\mu\tfrac{\lambda^a}{2}+ig_2 W^i_\mu\tfrac{\sigma^i}{2}+ig_1 Y B_\mu,\quad
+\cancel{D} = \gamma^\mu D_\mu
+$$
+
+
 
 $$\begin{aligned}
 \mathcal L_{\rm gauge}&=-\tfrac14 G^a_{\mu\nu}G^{a\mu\nu}-\tfrac14 W^i_{\mu\nu}W^{i\mu\nu}-\tfrac14 B_{\mu\nu}B^{\mu\nu}\\[4pt]
-\mathcal L_{\rm spinor}&=i\left(\bar L\gamma^\mu D_\mu L+\bar e_R\gamma^\mu D_\mu e_R+\bar Q\gamma^\mu D_\mu Q\right.\\
-&\qquad\left.+\bar u_R\gamma^\mu D_\mu u_R+\bar d_R\gamma^\mu D_\mu d_R\right)\\[4pt]
-\mathcal L_{\rm Higgs}&=D_\mu\phi^\dagger D^\mu\phi-\lambda\left(\phi^\dagger\phi-\tfrac{\mu^2}{2\lambda}\right)^2\\[4pt]
-\mathcal L_{\rm Yukawa}&=-\left(f_{mn}\bar L_m e_{Rn}\phi+h_{mn}\bar Q_m d_{Rn}\phi\right.\\
-&\qquad\left.+k_{mn}\bar Q_m u_{Rn}\tilde\phi\right)+\text{h.c.},\quad\tilde\phi=\begin{pmatrix}\phi^{0*}\\-\phi^{+*}\end{pmatrix}\\[4pt]
-\mathcal L_\Theta&=-\sum_{k=1}^3\frac{g_k^2\Theta_k}{32\pi^2}F^{(k)}_{\mu\nu}\tilde F^{(k)\mu\nu},\quad \tilde F_{\mu\nu}=\tfrac12\epsilon_{\mu\nu\alpha\beta}F^{\alpha\beta}
+\mathcal L_{\rm Higgs}&=D_\mu\Phi^\dagger D^\mu\Phi-\lambda\left(\Phi^\dagger\Phi-\tfrac{\mu^2}{2\lambda}\right)^2,
+\quad \Phi = \tfrac{1}{\sqrt 2}
+\begin{pmatrix}\sqrt2 \phi^+ \\ \phi^0 + ia^0 \end{pmatrix}\\
+\mathcal L_{\rm spinor}&=
+i\bar L_m\cancel{D} L_m+
+i\bar e_{R,m}\cancel{D} e_{R,m}+
+i\bar Q_m\cancel{D} Q_m +
+i\bar u_{R,m}\cancel{D} u_{R,m}+
+i\bar d_{R,m}\cancel{D} d_{R,m}\\
+\mathcal L_{\rm Yukawa}&=
+-Y^\ell_{mn}\bar L_m e_{Rn}\Phi
+-Y^d_{mn}\bar{Q}_m d_{Rn}\Phi
+-Y^u_{mn}\bar{Q}_m u_{Rn}\tilde\Phi+\text{h.c.}\\
+&\tilde{\Phi} = i\sigma_2 \Phi^*
 \end{aligned}$$
 
-$$G\tilde G=\partial_\mu k^\mu,\ k^\mu=2\epsilon^{\mu\alpha\beta\gamma}(G^a_\alpha\partial_\beta G^a_\gamma+\tfrac{g_3}{3}f^{abc}G^a_\alpha G^b_\beta G^c_\gamma)$$
 
 ## Electroweak symmetry breaking
 
+
+$$
+\Phi_a \to \exp \left(i\vec{\beta}\cdot \tfrac{\vec{\sigma}}{2}\right)_a{}^b \Phi_b,\quad
+\Phi_a \to \exp \left(i\tfrac{\rho}{2}\right)\Phi_a
+$$
+
+$$
+\Phi_0 = \frac{1}{\sqrt 2} \begin{pmatrix}0 \\ v \end{pmatrix},\quad
+v = \frac{\mu}{\sqrt{\lambda}}
+$$
+
+$$
+\begin{aligned}
+\delta \Phi_0 = 0 
+&\Rightarrow
+\begin{pmatrix}
+\rho + \beta^3 & \beta^1 - i\beta^2 \\
+\beta^1 + i \beta^2 & \rho - \beta^3
+\end{pmatrix}
+\begin{pmatrix}
+0 \\ v
+\end{pmatrix} = 0\\
+&\Rightarrow
+\beta^1=\beta^2=0, \beta^3 = \rho
+\end{aligned}
+$$
+
+$$
+e^{i(T^3 + Y)\rho} \subset U(1)_{EM} \text{ is residual symmetry}
+$$
+
+coset space = $G/H$ = $\mathcal{M}$ = $\frac{SU(2)\times  U(1)}{U(1)_{EM}}$
 
 ## Fermion currents
 
