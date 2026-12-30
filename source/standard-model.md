@@ -140,6 +140,72 @@ $$
 
 coset space = $G/H$ = $\mathcal{M}$ = $\frac{SU(2)\times  U(1)}{U(1)_{EM}}$
 
+### Unitary gauge
+
+Broken generators: 
+$\vec{k} = \left(\tfrac12 \sigma^1,
+\tfrac12 \sigma^2,
+\tfrac12 \sigma^3 - Y\right).$
+
+
+$$
+\begin{aligned}
+\text{broken generator coords}
+& = \text{unitary gauge compensations}\\
+& = \text{would-be Goldstones}
+\end{aligned}
+$$
+
+$$
+\Phi_{\rm uni} \equiv \frac{1}{\sqrt 2} \begin{pmatrix}0 \\ v + H(x) \end{pmatrix}
+$$
+
+$$
+\Phi(x) = \exp (i \xi^i(x) k^i) \Phi_{\rm uni}
+$$
+
+### Higgs, W, Z mass
+
+$$
+\begin{aligned}
+D_\mu\Phi_{\rm uni} &= \frac{1}{\sqrt 2}\begin{pmatrix}0 \\ \partial_\mu H\end{pmatrix}\\
+&+\frac{i}{2}
+\begin{pmatrix}
+g_1B_\mu+g_2W^3_\mu & g_2W^1_\mu-ig_2W^2_\mu\\
+g_2W^1_\mu+ig_2W^2_\mu & g_1B_\mu-g_2W^3_\mu
+\end{pmatrix}
+\Phi_{\rm uni}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+|D_\mu\Phi_{\rm uni}|^2-V(\Phi_{\rm uni})
+&= \tfrac12\partial_\mu H\partial^\mu H\\
+&+\tfrac18(v+H)^2 g_2^2 |W^1_\mu+i W^2_\mu|^2\\
+&+\tfrac18(v+H)^2\left(g_1B_\mu-g_2W^3_\mu\right)^2\\
+&-\lambda v^2 H^2 + O(H^3)
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\tan\theta_W &\equiv g_1/g_2\\
+W^\pm_\mu &= (W^1_\mu \mp i W^2_\mu)/\sqrt 2\\
+A_\mu &= B_\mu\cos\theta_W + W^3_\mu\sin\theta_W\\
+Z_\mu &= -B_\mu\sin\theta_W + W^3_\mu\cos\theta_W
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+  m_H^2 &= 2\lambda v ^2 = 2 \mu^2 \\
+  m_\pm^2 &= m_1^2 = m_2^2 = g_2^2 v^2 /4 \\
+  m_Z^2 &= (g_1^2 + g_2^2) v^2 /4 \\
+\end{aligned}
+$$
+
+
 ## Fermion currents
 
 
