@@ -1,5 +1,5 @@
 # source/ = physics (equations, numbers). build/ = site machinery. Root is only config.
-title: The Standard Model
+title: Field Notes
 baseurl: /the-SM   # project site lives at dcheng728.github.io/the-SM
 layouts_dir: build/layouts
 exclude: [build/layouts, readme.md, Gemfile, Gemfile.lock, AGENTS.md]
