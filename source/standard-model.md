@@ -99,8 +99,8 @@ i\bar u_{R,m}\cancel{D} u_{R,m}+
 i\bar d_{R,m}\cancel{D} d_{R,m}\\
 \mathcal L_{\rm Yukawa}&=
 -Y^\ell_{mn}\bar L_m e_{Rn}\Phi
--Y^d_{mn}\bar{Q}_m d_{Rn}\Phi
--Y^u_{mn}\bar{Q}_m u_{Rn}\tilde\Phi+\text{h.c.}\\
+-Y^u_{mn}\bar{Q}_m u_{Rn}\tilde\Phi
+-Y^d_{mn}\bar{Q}_m d_{Rn}\Phi+\text{h.c.}\\
 &\tilde{\Phi} = i\sigma_2 \Phi^*
 \end{aligned}$$
 
@@ -164,7 +164,7 @@ $$
 \Phi(x) = \exp (i \xi^i(x) k^i) \Phi_{\rm uni}
 $$
 
-### Higgs, W, Z, A 
+### Boson masses and Weinberg angle
 
 $$
 \begin{aligned}
@@ -221,12 +221,72 @@ $$
 
 
 
-## Fermion currents
+### Fermion mass and Yukawa
+
+$$
+\begin{aligned}
+\mathcal L_{\rm Yukawa}(\Phi_{\rm uni})
+= -\tfrac{v+H}{\sqrt 2}
+\Big(
+&Y^\ell_{mn}\bar e_{L,m}e_{R,n}\\
++ &Y^u_{mn}\bar u_{L,m}u_{R,n}+Y^d_{mn}\bar d_{L,m}d_{R,n}
+\Big)
++\text{h.c.}
+\end{aligned}
+$$
+
+**Singular-value-decomposition:** 
+any complex matrix $$Y$$ can be written as
+$$
+Y = U\Sigma W^\dagger,
+$$
+where $$U$$ and $$W$$ are unitary, and $$\Sigma$$ is diagonal with real, non-negative entries.
+
+
+
+
+$$
+\begin{aligned}
+Y^\ell &= \tfrac{\sqrt 2}{v}U^\ell{\rm diag}(m_e,m_\mu,m_\tau)W^{\ell\dagger}\\
+Y^u &= \tfrac{\sqrt 2}{v}U^u{\rm diag}(m_u,m_c,m_t)W^{u\dagger}\\
+Y^d &= \tfrac{\sqrt 2}{v}U^d{\rm diag}(m_d,m_s,m_b)W^{d\dagger}
+\end{aligned}
+$$
+
+Mass basis:
+
+$$
+\begin{aligned}
+L &\to U^\ell L, & e_R &\to W^\ell e_R\\
+Q &\to \begin{pmatrix}U^u u_L\\ U^d d_L\end{pmatrix}, &
+\begin{matrix}u_R\\ d_R\end{matrix} &\begin{matrix}{}\to W^u u_R\\ {}\to W^d d_R\end{matrix}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\mathcal L_{\rm Yukawa}(\Phi_{\rm uni})
+= -\left(1+\tfrac{H}{v}\right)
+\Big(
+&m^\ell_n(\bar e_{L,n}e_{R,n}+\bar e_{R,n}e_{L,n})\\
++ &m^u_n(\bar u_{L,n}u_{R,n}+\bar u_{R,n}u_{L,n})\\
++ &m^d_n(\bar d_{L,n}d_{R,n}+\bar d_{R,n}d_{L,n})
+\Big)
+\end{aligned}
+$$
+
+| Current value <sup>[[1]](#ref-1)</sup> | $$n=1$$ | $$n=2$$ | $$n=3$$ |
+|---|---|---|---|
+| $$m^\ell_n$$ | 0.511 $$\mathrm{MeV}$$<br>(± $$1.6\times10^{-10}$$) | 106 $$\mathrm{MeV}$$<br>(± $$2.3\times10^{-6}$$) | 1.78 $$\mathrm{GeV}$$<br>(± $$9\times10^{-5}$$) |
+| $$m^u_n$$ | 2.16 $$\mathrm{MeV}$$<br>(± 0.04) | 1.27 $$\mathrm{GeV}$$<br>(± 0.0027) | 173 $$\mathrm{GeV}$$<br>(± 0.27) |
+| $$m^d_n$$ | 4.70 $$\mathrm{MeV}$$<br>(± 0.04) | 92.9 $$\mathrm{MeV}$$<br>(± 0.4) | 4.19 $$\mathrm{GeV}$$<br>(± 0.004) |
+
+Scales: $$m_{u,d,s}\vert_{2\mathrm{GeV}}$$, $$m_c\vert_{m_c}$$, $$m_b\vert_{m_b}$$.
 
 
 <details markdown="1">
 <summary>References</summary>
 
-1. {:#ref-1} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Physical constants](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf), [Electroweak model](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf).
+1. {:#ref-1} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Physical constants](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf), [Electroweak model](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf), [Leptons](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf), [Quarks](https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf).
 
 </details>
