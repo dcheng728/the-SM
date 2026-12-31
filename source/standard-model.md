@@ -367,8 +367,12 @@ $$
 \end{aligned}
 $$
 
+<figure style="width: 330px; max-width: 100%">
+<img src="{{ '/source/images/fermi-theory.svg' | relative_url }}" alt="Left: a muon turns into a muon neutrino and an electron neutrino into an electron by exchanging a W, with coupling g2 at each vertex. Curved arrows show the currents J+ and J- along the two fermion lines. Right: at energies far below the W mass the two vertices merge into one four-fermion point with coupling G_F">
+</figure>
 
-The 4-Fermi theory with $[G_F]=[\text{mass}]^{-2}$ is non-renormalizable, an EFT.
+- The 4-Fermi theory with $[G_F]=[\text{mass}]^{-2}$ is non-renormalizable, an EFT.
+- Interpretation: if the W boson mass becomes heavy, it doesn't travel very far during exchanged, thus 4-pt diagram effectively 4-pt vertex
 
 |  | Current value [[2]](#ref-2) |
 |---|---|
