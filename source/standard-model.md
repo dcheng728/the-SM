@@ -32,7 +32,7 @@ Representations written $(\mathbf{n}_3,\mathbf{n}_2)_Y$.
 | $Q_m=(u_L,d_L)_m$ | quark doublet | $(\mathbf 3,\mathbf 2)_{1/6}$ |
 | $u_{Rm}$ | up quark | $(\mathbf 3,\mathbf 1)_{2/3}$ |
 | $d_{Rm}$ | down quark | $(\mathbf 3,\mathbf 1)_{-1/3}$ |
-| $\phi=(\phi^+,\phi^0)$ | Higgs | $(\mathbf 1,\mathbf 2)_{1/2}$ |
+| $\Phi$ | Higgs | $(\mathbf 1,\mathbf 2)_{1/2}$ |
 
 ## Symmetries
 Baker-Campbell-Hausdorff
@@ -135,7 +135,7 @@ $$
 $$
 
 $$
-e^{i(T^3 + Y)\rho} \subset U(1)_{EM} \text{ is residual symmetry}
+e^{i(T^3 + Y)\rho} \in U(1)_{EM} \text{ is residual symmetry}
 $$
 
 coset space = $G/H$ = $\mathcal{M}$ = $\frac{SU(2)\times  U(1)}{U(1)_{EM}}$
@@ -211,7 +211,7 @@ $$
 $$
 
 
-|  | Current value <sup>[[1]](#ref-1)</sup> |
+|  | Current value [[1]](#ref-1)[[2]](#ref-2) |
 |---|---|
 | $$m_H$$ | 125.13 ± 0.11 $$\mathrm{GeV}$$ |
 | $$m_W$$ | 80.3625 ± 0.0077 $$\mathrm{GeV}$$ |
@@ -275,7 +275,7 @@ $$
 \end{aligned}
 $$
 
-| Current value <sup>[[1]](#ref-1)</sup> | $$n=1$$ | $$n=2$$ | $$n=3$$ |
+| Current value [[3]](#ref-3)[[4]](#ref-4) | $$n=1$$, $$(e,u,d)$$ | $$n=2$$, $$(\mu,c,s)$$ | $$n=3$$, $$(\tau,t,b)$$ |
 |---|---|---|---|
 | $$m^\ell_n$$ | 0.511 $$\mathrm{MeV}$$<br>(± $$1.6\times10^{-10}$$) | 106 $$\mathrm{MeV}$$<br>(± $$2.3\times10^{-6}$$) | 1.78 $$\mathrm{GeV}$$<br>(± $$9\times10^{-5}$$) |
 | $$m^u_n$$ | 2.16 $$\mathrm{MeV}$$<br>(± 0.04) | 1.27 $$\mathrm{GeV}$$<br>(± 0.0027) | 173 $$\mathrm{GeV}$$<br>(± 0.27) |
@@ -283,10 +283,107 @@ $$
 
 Scales: $$m_{u,d,s}\vert_{2\mathrm{GeV}}$$, $$m_c\vert_{m_c}$$, $$m_b\vert_{m_b}$$.
 
+## Fermion currents
+
+### Charged current and CKM
+
+$$
+\begin{aligned}
+\mathcal L_{\rm spinor} &\supset -\frac{g_2}{\sqrt 2}W^+_\mu J^{+\mu}+\text{h.c.}\\
+\text{h.c.} &= -\frac{g_2}{\sqrt 2}W^-_\mu J^{-\mu}, \quad J^{-\mu}\equiv(J^{+\mu})^\dagger
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+J^{+\mu} = {} &\bar\nu_{L,n}\gamma^\mu e_{L,n}+\bar u_{L,n}\gamma^\mu d_{L,n}\\
+\xrightarrow{\text{mass basis}} {} &\bar\nu_{L,n}\gamma^\mu e_{L,n}+\bar u_{L,m}\gamma^\mu (V_{\rm CKM})_{mn}d_{L,n}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+V_{\rm CKM} &\equiv U^{u\dagger}U^d\\
+&= \begin{pmatrix}V_{ud} & V_{us} & V_{ub}\\ V_{cd} & V_{cs} & V_{cb}\\ V_{td} & V_{ts} & V_{tb}\end{pmatrix}\\
+&= 
+\begin{pmatrix}1 & 0 & 0\\ 0 & c_{23} & s_{23}\\ 0 & -s_{23} & c_{23}\end{pmatrix}
+\begin{pmatrix}c_{13} & 0 & s_{13}e^{-i\delta}\\ 0 & 1 & 0\\ -s_{13}e^{i\delta} & 0 & c_{13}\end{pmatrix}
+\begin{pmatrix}c_{12} & s_{12} & 0\\ -s_{12} & c_{12} & 0\\ 0 & 0 & 1\end{pmatrix}
+\end{aligned}
+$$
+
+- $$3\times3$$ unitary matrix has dim 9.
+- Individual phase redefinition of 6 LH quarks is dim 6, but overall phase shift leaves $V_{\rm CKM}$ invariant, so $V_{\rm CKM}$ has dim 9-5=4.
+- This can be parameterized with 3 mixing angles $$\theta_{mn}$$ ($$c_{mn}\equiv\cos\theta_{mn}$$, $$s_{mn}\equiv\sin\theta_{mn}$$) and the CP-violating KM phase $$\delta$$.
+
+|  | Current value [[5]](#ref-5) |
+|---|---|
+| $$\theta_{12}$$ | 13.01° ± 0.04° |
+| $$\theta_{23}$$ | $$2.40^{+0.05}_{-0.04}$$° |
+| $$\theta_{13}$$ | 0.216° ± 0.005° |
+| $$\delta$$ | 66.1° ± 1.4° |
+
+<figure style="width: 330px; max-width: 100%">
+<img src="{{ '/source/images/quark-mixing.svg' | relative_url }}" alt="W transitions between up-type quarks u, c, t and down-type quarks d, s, b. Within a generation the CKM element is about 1, between generations 1 and 2 about 0.2, between 2 and 3 about 0.04, between 1 and 3 below 0.01">
+</figure>
+
+### Neutral currents
+
+$$
+\begin{aligned}
+\mathcal L_{\rm spinor} &\supset -eA_\mu J^\mu_{\rm EM}-\frac{g_2}{\cos\theta_W}Z_\mu J^\mu_Z\\
+J^\mu_Z &\equiv J^\mu_3-\sin^2\theta_W J^\mu_{\rm EM}\\
+J^\mu_3 &= \bar L_n\gamma^\mu\frac{\sigma^3}{2}L_n+\bar Q_n\gamma^\mu\frac{\sigma^3}{2}Q_n\\
+J^\mu_{\rm EM} &= -(\bar e_{L,n}\gamma^\mu e_{L,n}+\bar e_{R,n}\gamma^\mu e_{R,n})\\
+&+\frac23(\bar u_{L,n}\gamma^\mu u_{L,n}+\bar u_{R,n}\gamma^\mu u_{R,n})\\
+&-\frac13(\bar d_{L,n}\gamma^\mu d_{L,n}+\bar d_{R,n}\gamma^\mu d_{R,n})
+\end{aligned}
+$$
+
+Mass basis: unchanged, since $$U^\dagger U=W^\dagger W=1$$. No flavor change at tree level.
+
+### Fermi theory [[6]](#ref-6) {#fermi-theory}
+
+$$
+\begin{aligned}
+\mathcal L &\supset m_W^2W^+_\mu W^{-\mu}-\frac{g_2}{\sqrt 2}\left(W^+_\mu J^{+\mu}+W^-_\mu J^{-\mu}\right)\\
+&+\frac12m_Z^2Z_\mu Z^\mu-\frac{g_2}{\cos\theta_W}Z_\mu J^\mu_Z
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+E\ll m_W,m_Z &\Rightarrow W,Z\text{ kinetic terms negligible}\\
+&\Rightarrow \frac{\partial\mathcal L}{\partial W^{\pm\mu}} = m_W^2W^\mp_\mu-\frac{g_2}{\sqrt 2}J^\pm_\mu = 0\\
+&\Rightarrow W^\mp_\mu = \frac{g_2}{\sqrt 2 m_W^2}J^\pm_\mu, \quad Z_\mu = \frac{g_2}{\cos\theta_W m_Z^2}J_{Z\mu}
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\mathcal L_{\rm eff} &= -\frac{g_2^2}{2m_W^2}J^+_\mu J^{-\mu}-\frac{g_2^2}{2\cos^2\theta_W m_Z^2}J_{Z\mu}J^\mu_Z\\
+&= -\frac{4G_F}{\sqrt 2}\left(J^+_\mu J^{-\mu}+J_{Z\mu}J^\mu_Z\right)\\
+\frac{G_F}{\sqrt 2} &\equiv \frac{g_2^2}{8m_W^2} = \frac{1}{2v^2}
+\end{aligned}
+$$
+
+
+The 4-Fermi theory with $[G_F]=[\text{mass}]^{-2}$ is non-renormalizable, an EFT.
+
+|  | Current value [[2]](#ref-2) |
+|---|---|
+| $$G_F$$ | $$(1.1663785\pm0.0000006)\times10^{-5}$$ $$\mathrm{GeV}^{-2}$$ |
+| $$v$$ | 246.22 $$\mathrm{GeV}$$ |
+
 
 <details markdown="1">
 <summary>References</summary>
 
-1. {:#ref-1} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Physical constants](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf), [Electroweak model](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf), [Leptons](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf), [Quarks](https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf).
+1. {:#ref-1} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Electroweak model and constraints on new physics](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf).
+2. {:#ref-2} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Physical constants](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf).
+3. {:#ref-3} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Leptons](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf).
+4. {:#ref-4} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [Quarks](https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf).
+5. {:#ref-5} Takahashi, F. et al. (Particle Data Group) (2026). Review of particle physics. Int. J. Mod. Phys. A 41, 2630011. [CKM quark-mixing matrix](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf).
+6. {:#ref-6} Schwartz, M. (2013). Quantum field theory and the Standard Model. CUP. Section 29.4.
 
 </details>
