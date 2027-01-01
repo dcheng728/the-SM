@@ -8,6 +8,10 @@ nav_order: 6
 # Statistics
 
 
+## Conventions
+
+- Data $$D$$, model $$M$$ with parameters $$\theta$$.
+
 ## Bayesian Statistics
 
 Knowledge = update(prior, data)
@@ -31,6 +35,33 @@ Bayes factor
 $$
 B_{01} = \frac{P(D|M_0)}{P(D|M_1)}
 $$
+
+## Gaussian Likelihood
+
+$$
+\begin{aligned}
+\ln\mathcal{L}_\theta &= -\frac{1}{2}\chi^2+\text{const}\\
+\chi^2 &\equiv \left(D-M(\theta)\right)^T \text{Cov}^{-1}\left(D-M(\theta)\right)\\
+\text{Cov} &\equiv \left\langle\left(D-M(\theta)\right)\left(D-M(\theta)\right)^T\right\rangle_D
+\end{aligned}
+$$
+
+- model prediction $$M(\theta)$$ and data covariance $$\text{Cov}$$, independent of $$\theta$$.
+- $\chi^2$ (dimensionless) has units of $z^2$, the number of STD away
+
+## Marginalization
+
+
+## Fisher Matrix
+
+$$
+F_{ij} \equiv -\left\langle\frac{\partial^2\ln\mathcal{L}_\theta}{\partial\theta_i\partial\theta_j}\right\rangle_D
+$$
+
+
+
+## MCMC
+
 
 <details markdown="1">
 <summary>References</summary>
