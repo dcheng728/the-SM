@@ -68,12 +68,12 @@ $$
 \end{aligned}
 $$
 
-Writing $\Omega_i = \tfrac{\rho_o}{\rho_{\rm crit}}$, $\rho_{\rm crit} = \tfrac{3H^2}{8\pi G}$,
+Writing $\Omega_i = \tfrac{\rho_{i,0}}{\rho_{\rm crit,0}}$, $\rho_{\rm crit,0} = \tfrac{3H_0^2}{8\pi G}$,
 
 $$
 \begin{aligned}
 H^2 
-&= H_0^2 [\Omega_r a^{-4} + \Omega_m a^{-3} + \Omega_\lambda],\quad \Omega_{m} = \Omega_{b} + \Omega_{c}\\
+&= H_0^2 [\Omega_r a^{-4} + \Omega_m a^{-3} + \Omega_\Lambda],\quad \Omega_{m} = \Omega_{b} + \Omega_{c}\\
 \frac{\ddot{a}}{a}
 &=-\frac{H_0^2}{2}[2\Omega_r a^{-4} + \Omega_m a^{-3} - 2 \Omega_\Lambda].
 \end{aligned}
