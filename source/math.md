@@ -14,7 +14,7 @@ nav_order: 9
 $$
 \begin{aligned}
 \sin (x\pm y) &= \sin x \cos y \pm \sin y\cos x\\
-\cos (x\pm y) &= \cos^2 x \mp \sin^2 y
+\cos (x\pm y) &= \cos x \cos y \mp \sin x \sin y
 \end{aligned}
 $$
 
@@ -27,7 +27,7 @@ $$
 \ln (1+x)
 &=x-\frac{1}{2}x^2 + ...\\
 \sqrt{1+x}
-&= 1+\frac12x-\frac18x+...
+&= 1+\frac12x-\frac18x^2+...
 \end{aligned}
 $$
 
